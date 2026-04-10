@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-pt" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevixCode | Desenvolvimento Web e Soluções Digitais</title>
+    <!-- Framework de Estilização -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fontes Modernas -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Biblioteca de Ícones -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+        .gradient-text { background: linear-gradient(135deg, #2563eb, #7c3aed); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+        @keyframes blob {
+            0% { transform: translate(-50%, -50%) scale(1); }
+            33% { transform: translate(-45%, -55%) scale(1.1); }
+            66% { transform: translate(-55%, -45%) scale(0.9); }
+            100% { transform: translate(-50%, -50%) scale(1); }
+        }
+        .animate-blob {
+            animation: blob 7s infinite alternate;
+        }
+        .animation-delay-2000 {
+            animation-delay: 2s;
+        }
+
+        /* Estilos da Marca e Logo */
+        .brand-container {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .logo-img {
+            height: 2rem; 
+            width: auto;
+            object-fit: contain;
+            margin-top: -2px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 selection:bg-blue-100 selection:text-blue-700">
+
+    <!-- Cabeçalho (Header) -->
+    <header class="fixed w-full z-50 glass border-b border-slate-200">
+        <nav class="container mx-auto px-4 md:px-6 py-4 flex justify-between items-center">
+            <a href="#" class="brand-container group">
+                <!-- Certifica-te de que o nome do ficheiro da imagem é exatamente este -->
+                <img src="Logo digital com circuito estilizado.jpg" alt="DevixCode Logo" class="logo-img transition-transform group-hover:scale-105" onerror="this.src='https://via.placeholder.com/40x40?text=DC'">
+                <span class="text-xl md:text-2xl font-extrabold tracking-tight">Devix<span class="text-blue-600">Code</span></span>
+            </a>
+            
+            <!-- Menu para Computador -->
+            <div class="hidden md:flex items-center space-x-8 font-semibold text-sm">
+                <a href="#portfolio" class="text-slate-600 hover:text-blue-600 transition">Portefólio</a>
+                <a href="#servicos" class="text-slate-600 hover:text-blue-600 transition">Serviços</a>
+                <a href="#contato" class="bg-blue-600 text-white px-6 py-2.5 rounded-full hover:bg-blue-700 hover:shadow-lg hover:shadow-blue-200 transition-all active:scale-95">
+                    Pedir Orçamento
+                </a>
+            </div>
+
+            <!-- Menu para Telemóvel -->
+            <button class="md:hidden text-slate-600">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Secção Inicial (Hero) -->
+    <section class="relative pt-32 pb-20 overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full -z-10 opacity-30">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl animate-blob"></div>
+            <div class="absolute top-40 right-10 w-72 h-72 bg-purple-400 rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-2000"></div>
+        </div>
+
+        <div class="container mx-auto px-6 text-center">
+            <div class="inline-flex items-center gap-2 bg-blue-50 border border-blue-100 px-4 py-2 rounded-full mb-8">
+                <span class="relative flex h-2 w-2">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                </span>
+                <span class="text-blue-700 text-xs font-bold uppercase tracking-widest">Tecnologia de Ponta</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight leading-tight">
+                Engenharia de software com <br> <span class="gradient-text">DNA Tecnológico.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 mb-10 max-w-3xl mx-auto leading-relaxed">
+                Potenciamos a sua presença digital através da <span class="font-bold text-slate-900">DevixCode</span>. Sites rápidos, seguros e com a identidade visual que o seu negócio merece.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#contato" class="w-full sm:w-auto text-lg bg-slate-900 text-white px-10 py-5 rounded-2xl font-bold hover:bg-slate-800 hover:shadow-2xl transition-all active:scale-95">
+                    Falar com Especialista
+                </a>
+                <a href="#portfolio" class="w-full sm:w-auto text-lg bg-white border border-slate-200 text-slate-700 px-10 py-5 rounded-2xl font-bold hover:bg-slate-50 transition-all flex items-center justify-center gap-2">
+                    Os Nossos Projetos <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção de Portefólio -->
+    <section id="portfolio" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div class="max-w-xl">
+                    <h2 class="text-blue-600 font-bold tracking-widest uppercase text-sm mb-4">Trabalhos Recentes</h2>
+                    <h3 class="text-4xl font-extrabold tracking-tight text-slate-900">A excelência técnica da DevixCode.</h3>
+                </div>
+                <p class="text-slate-500 max-w-xs text-sm">Projetos que unem design sofisticado e código limpo.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Projeto 1 -->
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-3xl aspect-[4/3] bg-slate-100 shadow-lg transition-all group-hover:shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=800" alt="PetShop" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="mt-6 px-2">
+                        <span class="text-blue-600 text-xs font-bold uppercase tracking-wider">Negócio Local</span>
+                        <h4 class="text-xl font-bold mt-1 text-slate-900">PetShop Amigão</h4>
+                        <p class="text-slate-500 text-sm mt-2 leading-relaxed">Presença digital completa com foco em vendas e marcação de serviços.</p>
+                    </div>
+                </div>
+
+                <!-- Projeto 2 -->
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-3xl aspect-[4/3] bg-slate-100 shadow-lg transition-all group-hover:shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=800" alt="Portfólio Pessoal" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="mt-6 px-2">
+                        <span class="text-blue-600 text-xs font-bold uppercase tracking-wider">Branding</span>
+                        <h4 class="text-xl font-bold mt-1 text-slate-900">Portefólio de Designer</h4>
+                        <p class="text-slate-500 text-sm mt-2 leading-relaxed">Um espaço único para mostrar trabalhos e atrair oportunidades.</p>
+                    </div>
+                </div>
+
+                <!-- Projeto 3 -->
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-3xl aspect-[4/3] bg-slate-100 shadow-lg transition-all group-hover:shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=800" alt="Clínica" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="mt-6 px-2">
+                        <span class="text-blue-600 text-xs font-bold uppercase tracking-wider">Health Tech</span>
+                        <h4 class="text-xl font-bold mt-1 text-slate-900">Clínica BioVida</h4>
+                        <p class="text-slate-500 text-sm mt-2 leading-relaxed">Design limpo e funcional para profissionais de saúde.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção de Serviços -->
+    <section id="servicos" class="py-24 bg-slate-900 text-white relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <h2 class="text-blue-400 font-bold tracking-widest uppercase text-sm mb-4">Serviços</h2>
+                <h3 class="text-4xl font-extrabold tracking-tight">O que a DevixCode entrega</h3>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="p-8 rounded-3xl bg-white/5 border border-white/10">
+                    <div class="bg-blue-600 w-12 h-12 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-blue-500/20">
+                        <i data-lucide="layers" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Front-end Moderno</h4>
+                    <p class="text-slate-400">Interfaces ultra-rápidas construídas com as tecnologias mais recentes.</p>
+                </div>
+                <div class="p-8 rounded-3xl bg-white/5 border border-white/10">
+                    <div class="bg-purple-600 w-12 h-12 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-purple-500/20">
+                        <i data-lucide="database" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Back-end Robusto</h4>
+                    <p class="text-slate-400">Arquitetura de dados segura preparada para suportar milhares de acessos.</p>
+                </div>
+                <div class="p-8 rounded-3xl bg-white/5 border border-white/10">
+                    <div class="bg-emerald-600 w-12 h-12 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-emerald-500/20">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Segurança Máxima</h4>
+                    <p class="text-slate-400">Implementação de protocolos de segurança para proteger os seus dados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé (Footer) -->
+    <footer id="contato" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="bg-blue-600 rounded-[3rem] p-12 md:p-20 text-center text-white relative overflow-hidden shadow-2xl">
+                <div class="relative z-10">
+                    <h2 class="text-4xl md:text-5xl font-extrabold mb-8 tracking-tight">Vamos construir algo incrível?</h2>
+                    <p class="text-blue-100 text-lg mb-12 max-w-2xl mx-auto">A DevixCode transforma desafios técnicos em vantagens competitivas para si.</p>
+                    
+                    <div class="flex flex-col md:flex-row gap-4 justify-center">
+                        <a href="https://api.whatsapp.com/send?phone=11947407744" target="_blank" class="inline-flex items-center justify-center gap-3 bg-white text-blue-600 px-10 py-5 rounded-2xl font-bold hover:bg-blue-50 transition-all hover:scale-105 shadow-xl">
+                            <i data-lucide="message-square"></i> Abrir WhatsApp de contacto
+                        </a>
+                        <a href="mailto:contato@devixcode.com" class="inline-flex items-center justify-center gap-3 bg-blue-700 text-white px-10 py-5 rounded-2xl font-bold hover:bg-blue-800 transition-all">
+                            Enviar Proposta
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Decoração Visual -->
+                <div class="absolute -bottom-20 -left-20 w-80 h-80 bg-blue-500 rounded-full opacity-50"></div>
+                <div class="absolute -top-20 -right-20 w-80 h-80 bg-blue-700 rounded-full opacity-50"></div>
+            </div>
+            
+            <div class="mt-20 flex flex-col md:flex-row justify-between items-center gap-6 text-slate-400 text-sm px-6">
+                <div class="flex items-center gap-3">
+                    <img src="Logo digital com circuito estilizado.jpg" alt="DevixCode Footer Logo" class="h-6 w-auto object-contain" onerror="this.style.display='none'">
+                    <span class="font-bold text-slate-900 uppercase">DevixCode</span> &copy; 2026
+                </div>
+                <div class="flex gap-8">
+                    <a href="#" class="hover:text-slate-900 transition font-medium">Privacidade</a>
+                    <a href="#" class="hover:text-slate-900 transition font-medium">Termos de Utilização</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para Inicializar Ícones -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
